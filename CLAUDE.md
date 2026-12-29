@@ -18,7 +18,7 @@ dotnet run --project Web/BlogSystem.Web
 ```
 
 - Running the web app requires a local SQL Server (default connection: `Server=.;Database=nikolay.it;Trusted_Connection=True`). Migrations are applied and seeders run automatically on every startup (`Startup.Configure`), so no manual `database update` is needed.
-- Tests use xunit.v3 + Moq + EF InMemory in `Tests/BlogSystem.Services.Data.Tests`. xunit.v3 test projects are executables (`<OutputType>Exe</OutputType>`); note that a xunit.v3 project with zero tests makes `dotnet test` fail with "Could not launch test process", so keep at least one test in the project. The project references `xunit.v3.mtp-off` rather than `xunit.v3`: the latter defaults to Microsoft.Testing.Platform, which makes plain `dotnet test` (VSTest mode) fail on .NET 10+ SDKs.
+- Tests use xunit.v3 + Moq + EF InMemory in `Tests/BlogSystem.Services.Data.Tests`. xunit.v3 test projects are executables (`<OutputType>Exe</OutputType>`); note that a xunit.v3 project with zero tests makes `dotnet test` fail with exit code 8 ("Zero tests ran"), so keep at least one test in the project. Tests run on Microsoft.Testing.Platform, not VSTest: `global.json` in the repo root opts `dotnet test` into it, and without that file `dotnet test` fails.
 - `Tests/Sandbox` is a console playground already wired with the full DI container, DbContext, and seeding — put throwaway experiment code in its `SandboxCode` method.
 
 ### EF Core migrations
