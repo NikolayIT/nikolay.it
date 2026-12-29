@@ -4,15 +4,15 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-Personal blog system (runs <https://nikolay.it> and a couple of other blogs) built with ASP.NET Core MVC on .NET 11, EF Core 11 + SQL Server. The solution is `src/BlogSystem.sln`; there is no code outside `src/`. The README still says ASP.NET Core 3.1 — it is outdated.
+Personal blog system (runs <https://nikolay.it> and a couple of other blogs) built with ASP.NET Core MVC on .NET 11, EF Core 11 + SQL Server. The solution is `src/BlogSystem.slnx`; there is no code outside `src/`. The README still says ASP.NET Core 3.1 — it is outdated.
 
 ## Commands
 
 Run from `src/`:
 
 ```powershell
-dotnet build BlogSystem.sln
-dotnet test BlogSystem.sln
+dotnet build BlogSystem.slnx
+dotnet test BlogSystem.slnx
 dotnet test Tests/BlogSystem.Services.Data.Tests --filter "FullyQualifiedName~<TestName>"   # single test
 dotnet run --project Web/BlogSystem.Web
 ```

@@ -1,0 +1,22 @@
+<Solution>
+  <Folder Name="/Data/">
+    <Project Path="Data/BlogSystem.Data.Common/BlogSystem.Data.Common.csproj" />
+    <Project Path="Data/BlogSystem.Data.Models/BlogSystem.Data.Models.csproj" />
+    <Project Path="Data/BlogSystem.Data/BlogSystem.Data.csproj" />
+  </Folder>
+  <Folder Name="/Services/">
+    <Project Path="Services/BlogSystem.Services.Data/BlogSystem.Services.Data.csproj" />
+    <Project Path="Services/BlogSystem.Services.Mapping/BlogSystem.Services.Mapping.csproj" />
+    <Project Path="Services/BlogSystem.Services/BlogSystem.Services.csproj" />
+  </Folder>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/BlogSystem.Services.Data.Tests/BlogSystem.Services.Data.Tests.csproj" />
+    <Project Path="Tests/Sandbox/Sandbox.csproj" />
+  </Folder>
+  <Folder Name="/Web/">
+    <Project Path="Web/BlogSystem.Web.Infrastructure/BlogSystem.Web.Infrastructure.csproj" />
+    <Project Path="Web/BlogSystem.Web.ViewModels/BlogSystem.Web.ViewModels.csproj" />
+    <Project Path="Web/BlogSystem.Web/BlogSystem.Web.csproj" />
+  </Folder>
+  <Project Path="BlogSystem.Common/BlogSystem.Common.csproj" />
+</Solution>

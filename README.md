@@ -86,8 +86,8 @@ The administration area is then available at `/Administration`.
 
 ```powershell
 cd src
-dotnet build BlogSystem.sln
-dotnet test BlogSystem.sln
+dotnet build BlogSystem.slnx
+dotnet test BlogSystem.slnx
 ```
 
 To run a single test:

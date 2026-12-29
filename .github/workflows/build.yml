@@ -21,13 +21,13 @@ jobs:
         dotnet-version: 11.0.x
 
     - name: Restore dependencies
-      run: dotnet restore BlogSystem.sln
+      run: dotnet restore BlogSystem.slnx
       working-directory: src
 
     - name: Build
-      run: dotnet build BlogSystem.sln --no-restore --configuration Release
+      run: dotnet build BlogSystem.slnx --no-restore --configuration Release
       working-directory: src
 
     - name: Test
-      run: dotnet test BlogSystem.sln --no-build --configuration Release
+      run: dotnet test BlogSystem.slnx --no-build --configuration Release
       working-directory: src
