@@ -13,7 +13,7 @@ An open source blog platform built with **ASP.NET Core MVC on .NET 11**, **Entit
 - ⚙️ **Database-backed settings** with seeding on startup
 - 🔐 **Administration area** (ASP.NET Core Identity) with CRUD for posts, pages, videos, and settings
 - 🗑️ **Soft delete** by default for all deletable entities, with global query filters
-- 🎨 **Bootstrap 5** and **Font Awesome 6** front end; client-side libraries restored via LibMan at build time
+- 🎨 **Bootstrap 5** and **Font Awesome 7** front end; client-side libraries restored via LibMan at build time
 - 📦 Runtime CSS/JS **bundling and minification** via [LigerShark.WebOptimizer](https://github.com/ligershark/WebOptimizer)
 - 🚀 Migrations and seeders run **automatically on startup** — no manual database setup
 
@@ -24,7 +24,7 @@ An open source blog platform built with **ASP.NET Core MVC on .NET 11**, **Entit
 | Web | ASP.NET Core MVC (.NET 11), Razor views, ASP.NET Core Identity |
 | Data access | Entity Framework Core 11, SQL Server, repository pattern |
 | Mapping | [Mapster](https://github.com/MapsterMapper/Mapster) (convention-based, registered by reflection) |
-| Front end | Bootstrap 5, Font Awesome 6, LibMan, WebOptimizer |
+| Front end | Bootstrap 5, Font Awesome 7, LibMan, WebOptimizer |
 | Testing | xUnit v3, Moq, EF Core InMemory |
 | Code quality | StyleCop.Analyzers with shared ruleset |
 
