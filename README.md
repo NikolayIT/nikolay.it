@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Build](https://github.com/NikolayIT/nikolay.it/actions/workflows/build.yml/badge.svg)](https://github.com/NikolayIT/nikolay.it/actions/workflows/build.yml)
 
-An open source blog platform built with **ASP.NET Core MVC on .NET 10**, **Entity Framework Core 10**, and **SQL Server**. It powers <https://nikolay.it>.
+An open source blog platform built with **ASP.NET Core MVC on .NET 11**, **Entity Framework Core 11**, and **SQL Server**. It powers <https://nikolay.it>.
 
 ## Features
 
@@ -21,8 +21,8 @@ An open source blog platform built with **ASP.NET Core MVC on .NET 10**, **Entit
 
 | Layer | Technology |
 | --- | --- |
-| Web | ASP.NET Core MVC (.NET 10), Razor views, ASP.NET Core Identity |
-| Data access | Entity Framework Core 10, SQL Server, repository pattern |
+| Web | ASP.NET Core MVC (.NET 11), Razor views, ASP.NET Core Identity |
+| Data access | Entity Framework Core 11, SQL Server, repository pattern |
 | Mapping | [Mapster](https://github.com/MapsterMapper/Mapster) (convention-based, registered by reflection) |
 | Front end | Bootstrap 5, Font Awesome 6, LibMan, WebOptimizer |
 | Testing | xUnit v3, Moq, EF Core InMemory |
@@ -56,7 +56,7 @@ src/
 
 ### Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/download)
+- [.NET 11 SDK](https://dotnet.microsoft.com/download)
 - SQL Server (LocalDB, Express, or full edition)
 
 ### Run the application

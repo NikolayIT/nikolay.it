@@ -61,8 +61,12 @@
             ////     services.AddHangfireServer(options => options.WorkerCount = 2);
             //// }
 
+            // EF Core 11 targets SQL Server 2022 (compatibility level 160) by default, which SQL Server 2019
+            // does not fully support. Stay on level 150 (SQL Server 2019), the EF Core 10 default.
             services.AddDbContext<ApplicationDbContext>(
-                options => options.UseSqlServer(this.configuration.GetConnectionString("DefaultConnection"))
+                options => options.UseSqlServer(
+                        this.configuration.GetConnectionString("DefaultConnection"),
+                        sqlServerOptions => sqlServerOptions.UseCompatibilityLevel(150))
                     .ConfigureWarnings(warnings => warnings.Ignore(RelationalEventId.PendingModelChangesWarning)));
 
             services.AddDefaultIdentity<ApplicationUser>(IdentityOptionsProvider.GetIdentityOptions)
